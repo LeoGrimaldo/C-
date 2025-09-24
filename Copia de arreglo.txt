@@ -1,0 +1,30 @@
+#include<stdio.h>
+#include<conio.h>
+
+main()
+
+{
+    int arreglo[5], nuevolugar,i,e, lista;
+    
+    for (i=0; i<5; i++)
+    {
+        printf("\n\n Introduzca el numero:");
+        scanf("%d", &arreglo[i]);
+    }
+    
+    for(int e=0; e<5; e++)
+    {
+        for(int w=e+1; w<5; w++)
+        {
+            if (arreglo[e]>arreglo[w])
+                nuevolugar=arreglo[w];
+                arreglo[w]=arreglo[e];
+                arreglo[e]=nuevolugar;
+        }
+    }
+    for(lista=0; lista<5; lista++)
+    {
+        printf("\n La nueva lista es: %d", arreglo[lista]);
+        
+    }
+}
